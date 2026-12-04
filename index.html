@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostel Geyser - Clingy Knob</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+  <header>
+    <div>
+      <h1>🚿 Hostel Geyser: Clingy Knob</h1>
+      <p>The knob gets attached. You just want hot water.</p>
+    </div>
+    <span class="tag">DUMBATHON GAME</span>
+  </header>
+
+  <main>
+    <div class="arena" id="arena">
+      <section class="geyser">
+        <div class="steam">♨️</div>
+        <div class="tank">
+          <div class="scale">
+            <span>OFF</span>
+            <span>WARM</span>
+            <span>HOT</span>
+          </div>
+          <div class="knob-wrap">
+            <div class="knob" id="knob"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="side">
+        <div class="panel">
+          <div class="statrow">
+            <span>🌡️ Geyser heat</span>
+            <span id="heatText">0%</span>
+          </div>
+          <div class="meter"><div id="heatFill" class="fill"></div></div>
+
+          <div class="statrow">
+            <span>🖱️ Shake speed</span>
+            <span id="speed">0 / sec</span>
+          </div>
+          <div class="meter"><div id="speedFill" class="fill"></div></div>
+
+          <div class="statrow">
+            <span>💌 Clinginess</span>
+            <span id="clingText">0%</span>
+          </div>
+          <div class="meter"><div id="clingFill" class="fill"></div></div>
+
+          <p>Time left</p>
+          <div class="big" id="time">30s</div>
+        </div>
+
+        <div class="message" id="message">
+          <span>Don't leave me!</span>
+          <small>The knob is already clingy.</small>
+        </div>
+      </section>
+    </div>
+
+    <div class="controls">
+      <button id="start">▶ START GAME</button>
+      <button id="reset">↻ RESET</button>
+    </div>
+
+    <div class="hint">
+      <b>How to play:</b>
+      Press START and shake your mouse left and right.
+      Shake faster to increase the geyser heat.
+      Reach 100% before time runs out!
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
